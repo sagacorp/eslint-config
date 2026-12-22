@@ -1,16 +1,11 @@
-'use strict'
+import { createConfigForNuxt } from '@nuxt/eslint-config/flat'
+import sagacorpBase from '@sagacorp/eslint-config-base'
 
-module.exports = {
-  extends: [
-    '@nuxtjs',
-    'plugin:nuxt/recommended',
-    '@sagacorp/base',
-  ],
-
-  rules: {
+export default [
+  {
+    ignores: ['.nuxt/'],
   },
 
-  ignorePatterns: [
-    '.nuxt/'
-  ]
-}
+  ...(await createConfigForNuxt().toConfigs()),
+  ...sagacorpBase,
+]

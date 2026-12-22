@@ -1,6 +1,6 @@
 {
   "name": "@sagacorp/eslint-config-base",
-  "version": "2.0.7",
+  "version": "3.0.0",
   "description": "ESlint config presets",
   "main": "index.js",
   "files": [
@@ -23,26 +23,27 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@vue/eslint-config-standard": "^8.0.1",
-    "eslint-formatter-gitlab": "^4.0.0",
-    "eslint-plugin-import": "^2.25.3",
+    "eslint-formatter-gitlab": "^7.2.0",
     "eslint-plugin-import-alias": "^1.2.0",
-    "eslint-plugin-n": "^15.2.3",
-    "eslint-plugin-node": "^11.1.0",
-    "eslint-plugin-promise": "^6.0.0",
-    "eslint-plugin-simple-import-sort": "^8.0.0",
-    "eslint-plugin-vue": "^9.19.2"
+    "eslint-plugin-import-x": "^4.20.4",
+    "eslint-plugin-simple-import-sort": "^14.0.0",
+    "eslint-plugin-vue": "^10.14.0",
+    "globals": "^17.15.1",
+    "vue-eslint-parser": "^10.5.1"
   },
   "devDependencies": {
-    "eslint": "^8.0.1",
-    "eslint-plugin-eslint-plugin": "^5.0.6",
-    "eslint-plugin-node": "^11.1.0"
+    "eslint": "^10.17.0",
+    "eslint-plugin-eslint-plugin": "^7.6.2"
   },
   "engines": {
-    "node": "14.x || 16.x || >= 18"
+    "node": "^18.18.0 || ^20.9.0 || >=21.1.0"
   },
   "peerDependencies": {
-    "eslint": ">=6"
+    "eslint": "^9.10.0 || ^10.0.0"
   },
-  "license": "ISC"
+  "license": "ISC",
+  "type": "module",
+  "exports": {
+    ".": "./index.js"
+  }
 }
