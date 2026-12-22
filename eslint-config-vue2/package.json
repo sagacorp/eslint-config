@@ -1,6 +1,6 @@
 {
   "name": "@sagacorp/eslint-config-vue2",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "description": "ESlint config presets",
   "main": "index.js",
   "files": [
@@ -23,8 +23,8 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@sagacorp/eslint-config-base": "^3.0.0",
-    "@sagacorp/eslint-config-typescript": "^3.0.0",
+    "@sagacorp/eslint-config-base": "^4.0.0",
+    "@sagacorp/eslint-config-typescript": "^4.0.0",
     "@vue/eslint-config-standard": "^9.0.1",
     "@vue/eslint-config-typescript": "^14.9.0",
     "eslint-plugin-vue": "^10.14.0"
