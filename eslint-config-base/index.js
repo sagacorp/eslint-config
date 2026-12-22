@@ -1,5 +1,4 @@
 import * as importX from 'eslint-plugin-import-x'
-import importAlias from 'eslint-plugin-import-alias'
 import simpleImportSort from 'eslint-plugin-simple-import-sort'
 import vue from 'eslint-plugin-vue'
 import globals from 'globals'
@@ -16,7 +15,6 @@ export default [
 
     plugins: {
       'import-x': importX,
-      'import-alias': importAlias,
       'simple-import-sort': simpleImportSort,
       vue,
     },
@@ -26,7 +24,7 @@ export default [
       'no-debugger': process.env.NODE_ENV === 'development' ? 'off' : 'error',
       camelcase: 'off',
       'arrow-parens': ['error', 'as-needed'],
-      'import-alias/import-alias': ['error', { relativeDepth: 0, aliases: [{ alias: '@', matcher: '^src' }] }],
+      'no-restricted-imports': ['error', { patterns: [{ group: ['../*'], message: 'Use the @/ alias instead of a parent-relative import' }] }],
       'import-x/extensions': ['error', 'always', { js: 'never', ts: 'never', cjs: 'never', cts: 'never', mjs: 'never', mts: 'never', jsx: 'never', tsx: 'never' }],
       'simple-import-sort/imports': ['error',
         {
