@@ -1,11 +1,11 @@
-'use strict'
+import tailwindcss from 'eslint-plugin-tailwindcss'
 
-module.exports = {
-  extends: [
-    'plugin:tailwindcss/recommended',
-  ],
+export default [
+  tailwindcss.configs.recommended,
 
-  rules: {
-    'tailwindcss/no-custom-classname': 'off',
-  }
-}
+  {
+    rules: {
+      'tailwindcss/no-custom-classname': 'off',
+    },
+  },
+]
